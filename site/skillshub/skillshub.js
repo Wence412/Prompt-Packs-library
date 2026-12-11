@@ -101,7 +101,7 @@
     el.q.value = params.get('q') || '';
   }
 
-  fetch('skillslab/skills.json', { cache: 'no-cache' })
+  fetch('skillshub/skills.json', { cache: 'no-cache' })
     .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then((data) => {
       state.skills = Array.isArray(data.skills) ? data.skills : [];
