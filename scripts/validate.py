@@ -42,6 +42,31 @@ def check_license_page(errors: list[str]) -> None:
         error(errors, "site/license/index.html is out of date. Run python3 scripts/build_license_page.py")
 
 
+def check_skillslab(errors: list[str]) -> None:
+    """Keep the SkillsLab data file consistent so the live page never shows a broken download."""
+    path = ROOT / "site" / "skillslab" / "skills.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        error(errors, f"site/skillslab/skills.json is unreadable: {exc}")
+        return
+    slugs = {c.get("slug") for c in data.get("categories", [])}
+    seen: set[str] = set()
+    for index, skill in enumerate(data.get("skills", []), start=1):
+        label = skill.get("id") or f"skill #{index}"
+        for field in ("id", "title", "description", "category"):
+            if not isinstance(skill.get(field), str) or not skill[field].strip():
+                error(errors, f"SkillsLab {label}: {field} must be a non-empty string")
+        if skill.get("id") in seen:
+            error(errors, f"SkillsLab duplicate id: {skill.get('id')}")
+        seen.add(skill.get("id"))
+        if skill.get("category") not in slugs:
+            error(errors, f"SkillsLab {label}: category {skill.get('category')!r} is not in categories")
+        file = skill.get("file")
+        if file and not (ROOT / "site" / file).is_file():
+            error(errors, f"SkillsLab {label}: download file site/{file} does not exist")
+
+
 def main() -> int:
     errors: list[str] = []
     data = json.loads((ROOT / "prompts.json").read_text(encoding="utf-8"))
@@ -196,6 +221,7 @@ def main() -> int:
 
     check_local_links(errors)
     check_license_page(errors)
+    check_skillslab(errors)
     if errors:
         print("Validation failed:", file=sys.stderr)
         print("\n".join(f"- {item}" for item in errors), file=sys.stderr)
