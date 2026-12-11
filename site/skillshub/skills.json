@@ -1,4 +1,172 @@
 {
-  "categories": [],
-  "skills": []
+  "categories": [
+    {
+      "slug": "training",
+      "label": "Training and L&D"
+    },
+    {
+      "slug": "ai-work",
+      "label": "AI workflows and prompts"
+    },
+    {
+      "slug": "content-brand",
+      "label": "Content and brand"
+    },
+    {
+      "slug": "business-research",
+      "label": "Business and research"
+    }
+  ],
+  "skills": [
+    {
+      "id": "training-documentation-developer",
+      "title": "Training Documentation Developer",
+      "description": "Convert approved process notes into review-ready SOPs, matching job aids, training materials and assessments. Preserves facts, flags gaps and requires human review.",
+      "category": "training",
+      "platforms": [
+        "chatgpt"
+      ],
+      "file": "assets/skills/training-documentation-developer.zip"
+    },
+    {
+      "id": "build-training-that-changes-work",
+      "title": "Build Training That Changes Work",
+      "description": "Diagnose the performance need before recommending a course, then design the programme, materials, facilitation, transfer and evaluation.",
+      "category": "training",
+      "platforms": [
+        "chatgpt"
+      ],
+      "file": "assets/skills/build-training-that-changes-work.zip"
+    },
+    {
+      "id": "assessment-source-trace",
+      "title": "Assessment Source Trace",
+      "description": "Trace every quiz or knowledge-check item to the exact line of source material it came from. Marks each item traced, partly traced or not traced.",
+      "category": "training",
+      "platforms": [
+        "chatgpt"
+      ],
+      "file": "assets/skills/assessment-source-trace.zip"
+    },
+    {
+      "id": "ld-level3-impact-kit",
+      "title": "L&D Level 3 Impact Kit",
+      "description": "Design Kirkpatrick Level 3 behavior evaluation tools, then turn post-training observation or survey data into an executive impact report.",
+      "category": "training",
+      "platforms": [
+        "gemini"
+      ],
+      "file": "assets/skills/ld-level3-impact-kit.zip"
+    },
+    {
+      "id": "video-to-sop-extractor",
+      "title": "Video to SOP Extractor",
+      "description": "Turn a walkthrough video, screen recording or step-by-step transcript into a standard operating procedure and a visual job aid.",
+      "category": "training",
+      "platforms": [
+        "gemini"
+      ],
+      "file": "assets/skills/video-to-sop-extractor.zip"
+    },
+    {
+      "id": "master-prompt-engineer",
+      "title": "Master Prompt Engineer",
+      "description": "Write, tighten and audit prompts with 10 structural rules, honesty guardrails and more than 80 ready-to-use shortcuts.",
+      "category": "ai-work",
+      "platforms": [
+        "claude"
+      ],
+      "file": "assets/skills/master-prompt-engineer.zip"
+    },
+    {
+      "id": "workflow-blueprint-architect",
+      "title": "Workflow Blueprint Architect",
+      "description": "Specify automations for n8n, Make or Zapier: automate-or-not decisions, data mapping, error handling, retries, review queues and runbooks. Writes specs as text and does not build or run workflows.",
+      "category": "ai-work",
+      "platforms": [
+        "claude"
+      ],
+      "file": "assets/skills/workflow-blueprint-architect.zip"
+    },
+    {
+      "id": "ai-output-review-gate",
+      "title": "AI Output Review Gate",
+      "description": "Review one type of AI-drafted document against a fixed rubric. Returns pass, fix or fail, with every failed line quoted from the draft.",
+      "category": "ai-work",
+      "platforms": [
+        "chatgpt"
+      ],
+      "file": "assets/skills/ai-output-review-gate.zip"
+    },
+    {
+      "id": "ai-workflow-baseline-kit",
+      "title": "AI Workflow Baseline Kit",
+      "description": "Record the before-AI baseline for one task, then compare the after-AI results in a spreadsheet with built-in formulas for time, errors and net minutes per month.",
+      "category": "ai-work",
+      "platforms": [
+        "chatgpt"
+      ],
+      "file": "assets/skills/ai-workflow-baseline-kit.zip"
+    },
+    {
+      "id": "content-repurposing-planner",
+      "title": "Content Repurposing Planner",
+      "description": "Turn one piece of content into posts, threads, a newsletter angle, carousel ideas and a video outline. Also builds a seven-day calendar, hooks and ideas. Drafts only.",
+      "category": "content-brand",
+      "platforms": [
+        "claude"
+      ],
+      "file": "assets/skills/content-repurposing-planner.zip"
+    },
+    {
+      "id": "brand-identity-kit",
+      "title": "Brand Identity Kit",
+      "description": "Produce a starter brand kit in one response: a logo concept with a working SVG mark, guidelines with accessibility-checked contrast, and an AI instruction block that carries the brand voice.",
+      "category": "content-brand",
+      "platforms": [
+        "claude"
+      ],
+      "file": "assets/skills/brand-identity-kit.zip"
+    },
+    {
+      "id": "offer-diagnostic",
+      "title": "Offer Diagnostic",
+      "description": "Diagnose why a live offer is not converting. Scores five failure classes against your evidence, names the most likely cause and the cheapest test to confirm it.",
+      "category": "business-research",
+      "platforms": [
+        "claude"
+      ],
+      "file": "assets/skills/offer-diagnostic.zip"
+    },
+    {
+      "id": "live-competitor-intel-brief",
+      "title": "Live Competitor Intel Brief",
+      "description": "Research competitor pricing, launches, positioning shifts and market news with web search, and return a competitor intelligence brief.",
+      "category": "business-research",
+      "platforms": [
+        "gemini"
+      ],
+      "file": "assets/skills/live-competitor-intel-brief.zip"
+    },
+    {
+      "id": "rfp-vendor-matrix-builder",
+      "title": "RFP Vendor Matrix Builder",
+      "description": "Compare two or more vendor proposals in one normalized matrix, with a hidden-cost audit and an objective recommendation brief.",
+      "category": "business-research",
+      "platforms": [
+        "gemini"
+      ],
+      "file": "assets/skills/rfp-vendor-matrix-builder.zip"
+    },
+    {
+      "id": "creator-sponsor-prospect-brief",
+      "title": "Creator Sponsor Prospect Brief",
+      "description": "Research a target sponsor with live web search, then build a pitch brief and outreach sequence from its recent campaigns, launches and messaging.",
+      "category": "business-research",
+      "platforms": [
+        "gemini"
+      ],
+      "file": "assets/skills/creator-sponsor-prospect-brief.zip"
+    }
+  ]
 }
