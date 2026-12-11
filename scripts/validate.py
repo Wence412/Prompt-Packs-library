@@ -57,6 +57,9 @@ def check_skillshub(errors: list[str]) -> None:
         for field in ("id", "title", "description", "category"):
             if not isinstance(skill.get(field), str) or not skill[field].strip():
                 error(errors, f"SkillsHub {label}: {field} must be a non-empty string")
+        platforms = skill.get("platforms")
+        if not isinstance(platforms, list) or not platforms or not set(platforms) <= {"claude", "chatgpt", "gemini"}:
+            error(errors, f"SkillsHub {label}: platforms must be a non-empty list of claude, chatgpt, gemini")
         if skill.get("id") in seen:
             error(errors, f"SkillsHub duplicate id: {skill.get('id')}")
         seen.add(skill.get("id"))
